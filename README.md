@@ -13,3 +13,5 @@ Bounty: https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f0
 ```bash
 python3 main.py
 ```
+
+The line lands in `$MAKEFUN_OUTPUT_DIR/entry.txt`, or `/output/entry.txt` when that variable is unset.
